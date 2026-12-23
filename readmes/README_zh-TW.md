@@ -55,7 +55,6 @@ signtool sign /f cert.pfx /p password ^
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 網址格式：`http://<伺服器位址>/<yyyy-MM-ddTHH:mm:ss>`，省略時間則使用伺服器目前時間。
 

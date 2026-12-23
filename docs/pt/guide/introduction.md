@@ -38,4 +38,3 @@ A Microsoft suspendeu a emissão de certificados CA de assinatura cruzada EV em 
 |---|---|
 | `http://timers.dns.navy/` | ✅ Disponível |
 | `http://timers.524228.xyz/` | ✅ Disponível |
-| `http://timers.us.kg/` | ✅ Disponível |

@@ -55,7 +55,6 @@ Die folgenden öffentlichen Dienste können direkt verwendet werden; die Root-Ze
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 URL-Format: `http://<Serveradresse>/<yyyy-MM-ddTHH:mm:ss>`; wird die Zeit weggelassen, wird die aktuelle Serverzeit verwendet.
 

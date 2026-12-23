@@ -38,4 +38,3 @@ Nel luglio 2019 Microsoft ha sospeso l'emissione di certificati CA con firma inc
 |---|---|
 | `http://timers.dns.navy/` | ✅ Disponibile |
 | `http://timers.524228.xyz/` | ✅ Disponibile |
-| `http://timers.us.kg/` | ✅ Disponibile |

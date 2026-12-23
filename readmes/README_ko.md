@@ -55,7 +55,6 @@ signtool sign /f cert.pfx /p password ^
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 주소 형식: `http://<server>/<yyyy-MM-ddTHH:mm:ss>`, 시간을 생략하면 서버의 현재 시간을 사용합니다.
 

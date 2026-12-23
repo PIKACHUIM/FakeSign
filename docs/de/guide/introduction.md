@@ -36,4 +36,3 @@ Microsoft hat im Juli 2019 die Ausstellung von EV-Cross-Signing-Zertifikaten dur
 |-----|--------|
 | `http://timers.dns.navy/` | ✅ Aktiv |
 | `http://timers.524228.xyz/` | ✅ Aktiv |
-| `http://timers.us.kg/` | ✅ Aktiv |

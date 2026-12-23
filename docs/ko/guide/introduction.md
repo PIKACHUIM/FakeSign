@@ -36,4 +36,3 @@
 |-----|--------|
 | `http://timers.dns.navy/` | ✅ 사용 가능 |
 | `http://timers.524228.xyz/` | ✅ 사용 가능 |
-| `http://timers.us.kg/` | ✅ 사용 가능 |

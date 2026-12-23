@@ -38,4 +38,3 @@
 |---|---|
 | `http://timers.dns.navy/` | ✅ متاحة |
 | `http://timers.524228.xyz/` | ✅ متاحة |
-| `http://timers.us.kg/` | ✅ متاحة |

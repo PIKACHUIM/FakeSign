@@ -55,7 +55,6 @@ GUI でも利用できます。[署名ツール](https://github.com/PIKACHUIM/Fa
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 アドレス形式：`http://<サーバーアドレス>/<yyyy-MM-ddTHH:mm:ss>`。時刻を省略するとサーバーの現在時刻が使用されます。
 

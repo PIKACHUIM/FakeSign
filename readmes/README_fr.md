@@ -55,7 +55,6 @@ Les services publics suivants sont directement utilisables ; leurs certificats r
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 Format d'adresse : `http://<adresse-serveur>/<yyyy-MM-ddTHH:mm:ss>` ; si l'heure est omise, l'heure actuelle du serveur est utilisée.
 

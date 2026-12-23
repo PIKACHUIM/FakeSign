@@ -38,4 +38,3 @@
 |---|---|
 | `http://timers.dns.navy/` | ✅ 可用 |
 | `http://timers.524228.xyz/` | ✅ 可用 |
-| `http://timers.us.kg/` | ✅ 可用 |

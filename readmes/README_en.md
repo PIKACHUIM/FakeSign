@@ -55,7 +55,6 @@ Use any of the public servers below; their root certificates are included in the
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 URL format: `http://<server>/<yyyy-MM-ddTHH:mm:ss>`. Omit the time to use the server's current time.
 

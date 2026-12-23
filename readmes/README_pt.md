@@ -55,7 +55,6 @@ Você pode usar diretamente os seguintes serviços públicos; os certificados ra
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 Formato do endereço: `http://<endereço-do-servidor>/<yyyy-MM-ddTHH:mm:ss>`; se o horário for omitido, será usado o horário atual do servidor.
 

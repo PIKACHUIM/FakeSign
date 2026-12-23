@@ -36,4 +36,3 @@
 |-----|--------|
 | `http://timers.dns.navy/` | ✅ Работает |
 | `http://timers.524228.xyz/` | ✅ Работает |
-| `http://timers.us.kg/` | ✅ Работает |

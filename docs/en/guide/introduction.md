@@ -36,4 +36,3 @@ Microsoft suspended EV cross-signing certificate CA issuance in July 2019. Certi
 |-----|--------|
 | `http://timers.dns.navy/` | ✅ Active |
 | `http://timers.524228.xyz/` | ✅ Active |
-| `http://timers.us.kg/` | ✅ Active |

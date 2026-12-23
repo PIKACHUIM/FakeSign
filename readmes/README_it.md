@@ -55,7 +55,6 @@ Puoi usare direttamente i seguenti server pubblici; i certificati radice sono gi
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 Formato dell'indirizzo: `http://<server>/<yyyy-MM-ddTHH:mm:ss>`; se ometti l'orario viene usato l'orario corrente del server.
 

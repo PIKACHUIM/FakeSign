@@ -55,7 +55,6 @@ signtool sign /f cert.pfx /p password ^
 
 - `http://timers.dns.navy/`
 - `http://timers.524228.xyz/`
-- `http://timers.us.kg/`
 
 Формат адреса: `http://<адрес сервера>/<yyyy-MM-ddTHH:mm:ss>`; если время не указано, используется текущее время сервера.
 

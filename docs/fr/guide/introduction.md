@@ -36,4 +36,3 @@ Microsoft a suspendu en juillet 2019 la délivrance de certificats EV contresign
 |-----|------|
 | `http://timers.dns.navy/` | ✅ Disponible |
 | `http://timers.524228.xyz/` | ✅ Disponible |
-| `http://timers.us.kg/` | ✅ Disponible |

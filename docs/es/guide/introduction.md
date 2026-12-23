@@ -36,4 +36,3 @@ Microsoft suspendió en julio de 2019 la emisión de CA de certificados EV de fi
 |-----|--------|
 | `http://timers.dns.navy/` | ✅ Activo |
 | `http://timers.524228.xyz/` | ✅ Activo |
-| `http://timers.us.kg/` | ✅ Activo |
