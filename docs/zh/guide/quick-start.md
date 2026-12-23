@@ -3,7 +3,7 @@
 ## 前置准备
 
 1. Windows 系统 (7/8/10/11)
-2. EV 代码签名证书（本项目 **不提供任何证书**）
+2. 带交叉签名的 EV 代码签名证书（本项目 **不提供任何证书**）
 3. [数字证书安装工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
 
 ## 步骤一：安装信任证书

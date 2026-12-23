@@ -8,7 +8,7 @@ Microsoft suspended EV cross-signing certificate CA issuance in July 2019. Certi
 
 ## How It Works
 
-1. Obtain a valid EV code signing certificate (within its validity period)
+1. Prepare a cross-signed EV code signing certificate (this project does not provide certificates)
 2. Set up a self-hosted timestamp server (TSA)
 3. Sign drivers with a custom timestamp URL, setting the time within the certificate's validity
 4. Windows validates the timestamp and confirms the signature was made during the certificate's validity

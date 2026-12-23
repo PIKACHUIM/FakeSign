@@ -18,7 +18,7 @@ TSWorker/src/
 |----------|----------|-------------|
 | `TSA_CERT` | Yes | PEM certificate |
 | `TSA_KEYS` | Yes | PEM private key |
-| `TSA_KEYS_TYPE` | No | Key type (default: RSA) |
+| `TSA_TYPE` | No | Key type (default: RSA) |
 | `TSA_FAKE` | No | Allow fake time (default: false) |
 
 ## API

@@ -33,12 +33,14 @@ msbuild TimeStamping.sln /p:Configuration=Release
 
 ### 修改配置
 
-编辑 `SignTool/Hooktool/main.cpp`，修改时间戳服务器地址：
+编辑 `SignTool/hook.ini`，修改时间戳服务器地址：
 
-```cpp
-wcscat(buf, L"http://your-server/path/");
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T00:00:00
+ServerURL=http://localhost:1003/TSA/
 ```
 
 ### 编译
 
-使用 Visual Studio 打开项目，选择 Release 配置编译。
+使用 Visual Studio 打开 `SignTool/HookSigntool.sln`，选择 Release 配置编译。

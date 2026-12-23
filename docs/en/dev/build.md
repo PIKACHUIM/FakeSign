@@ -19,4 +19,4 @@ msbuild TimeTool/TimeStamping.sln /p:Configuration=Release
 
 ## SignTool (HookSigntool)
 
-Edit `SignTool/Hooktool/main.cpp` to set your server URL, then build with Visual Studio.
+Edit `SignTool/hook.ini` to set your timestamp server URL, then open `SignTool/HookSigntool.sln` in Visual Studio and build.

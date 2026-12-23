@@ -1,101 +1,354 @@
 import { defineConfig } from 'vitepress'
 
+interface LocaleMessages {
+  code: string
+  label: string
+  lang: string
+  guide: string
+  dev: string
+  gettingStarted: string
+  advanced: string
+  devGuide: string
+  introduction: string
+  quickStart: string
+  driverSigning: string
+  principles: string
+  deployTsa: string
+  disclaimer: string
+  build: string
+  tsaWorker: string
+  hookSigntool: string
+  outline: string
+  prev: string
+  next: string
+}
+
+const localeMessages: LocaleMessages[] = [
+  {
+    code: 'zh',
+    label: '简体中文',
+    lang: 'zh-CN',
+    guide: '指南',
+    dev: '开发',
+    gettingStarted: '入门',
+    advanced: '进阶',
+    devGuide: '开发指南',
+    introduction: '项目介绍',
+    quickStart: '快速开始',
+    driverSigning: '驱动签名',
+    principles: '技术原理',
+    deployTsa: '自建服务',
+    disclaimer: '免责声明',
+    build: '编译构建',
+    tsaWorker: 'TSA Worker 开发',
+    hookSigntool: 'HookSigntool',
+    outline: '目录',
+    prev: '上一页',
+    next: '下一页',
+  },
+  {
+    code: 'zh-TW',
+    label: '繁體中文',
+    lang: 'zh-TW',
+    guide: '指南',
+    dev: '開發',
+    gettingStarted: '入門',
+    advanced: '進階',
+    devGuide: '開發指南',
+    introduction: '專案介紹',
+    quickStart: '快速開始',
+    driverSigning: '驅動簽名',
+    principles: '技術原理',
+    deployTsa: '自建服務',
+    disclaimer: '免責聲明',
+    build: '編譯構建',
+    tsaWorker: 'TSA Worker 開發',
+    hookSigntool: 'HookSigntool',
+    outline: '目錄',
+    prev: '上一頁',
+    next: '下一頁',
+  },
+  {
+    code: 'en',
+    label: 'English',
+    lang: 'en-US',
+    guide: 'Guide',
+    dev: 'Dev',
+    gettingStarted: 'Getting Started',
+    advanced: 'Advanced',
+    devGuide: 'Development',
+    introduction: 'Introduction',
+    quickStart: 'Quick Start',
+    driverSigning: 'Driver Signing',
+    principles: 'Principles',
+    deployTsa: 'Deploy TSA',
+    disclaimer: 'Disclaimer',
+    build: 'Build',
+    tsaWorker: 'TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'On this page',
+    prev: 'Previous page',
+    next: 'Next page',
+  },
+  {
+    code: 'ja',
+    label: '日本語',
+    lang: 'ja-JP',
+    guide: 'ガイド',
+    dev: '開発',
+    gettingStarted: 'はじめに',
+    advanced: '応用',
+    devGuide: '開発ガイド',
+    introduction: 'プロジェクト紹介',
+    quickStart: 'クイックスタート',
+    driverSigning: 'ドライバー署名',
+    principles: '技術原理',
+    deployTsa: 'セルフホスト',
+    disclaimer: '免責事項',
+    build: 'ビルド',
+    tsaWorker: 'TSA Worker 開発',
+    hookSigntool: 'HookSigntool',
+    outline: '目次',
+    prev: '前へ',
+    next: '次へ',
+  },
+  {
+    code: 'ko',
+    label: '한국어',
+    lang: 'ko-KR',
+    guide: '가이드',
+    dev: '개발',
+    gettingStarted: '시작하기',
+    advanced: '고급',
+    devGuide: '개발 가이드',
+    introduction: '프로젝트 소개',
+    quickStart: '빠른 시작',
+    driverSigning: '드라이버 서명',
+    principles: '기술 원리',
+    deployTsa: '자체 서비스',
+    disclaimer: '면책 조항',
+    build: '빌드',
+    tsaWorker: 'TSA Worker 개발',
+    hookSigntool: 'HookSigntool',
+    outline: '목차',
+    prev: '이전',
+    next: '다음',
+  },
+  {
+    code: 'fr',
+    label: 'Français',
+    lang: 'fr-FR',
+    guide: 'Guide',
+    dev: 'Dév',
+    gettingStarted: 'Démarrage',
+    advanced: 'Avancé',
+    devGuide: 'Guide de développement',
+    introduction: 'Introduction',
+    quickStart: 'Démarrage rapide',
+    driverSigning: 'Signature de pilote',
+    principles: 'Principes',
+    deployTsa: 'Héberger un TSA',
+    disclaimer: 'Avertissement',
+    build: 'Compilation',
+    tsaWorker: 'Développement TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'Sommaire',
+    prev: 'Précédent',
+    next: 'Suivant',
+  },
+  {
+    code: 'de',
+    label: 'Deutsch',
+    lang: 'de-DE',
+    guide: 'Anleitung',
+    dev: 'Entwicklung',
+    gettingStarted: 'Erste Schritte',
+    advanced: 'Erweitert',
+    devGuide: 'Entwicklungsanleitung',
+    introduction: 'Einführung',
+    quickStart: 'Schnellstart',
+    driverSigning: 'Treibersignierung',
+    principles: 'Funktionsprinzip',
+    deployTsa: 'TSA selbst hosten',
+    disclaimer: 'Haftungsausschluss',
+    build: 'Build',
+    tsaWorker: 'TSA-Worker-Entwicklung',
+    hookSigntool: 'HookSigntool',
+    outline: 'Auf dieser Seite',
+    prev: 'Zurück',
+    next: 'Weiter',
+  },
+  {
+    code: 'es',
+    label: 'Español',
+    lang: 'es-ES',
+    guide: 'Guía',
+    dev: 'Desarrollo',
+    gettingStarted: 'Primeros pasos',
+    advanced: 'Avanzado',
+    devGuide: 'Guía de desarrollo',
+    introduction: 'Introducción',
+    quickStart: 'Inicio rápido',
+    driverSigning: 'Firma de controladores',
+    principles: 'Principios',
+    deployTsa: 'Alojar TSA',
+    disclaimer: 'Descargo de responsabilidad',
+    build: 'Compilación',
+    tsaWorker: 'Desarrollo de TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'En esta página',
+    prev: 'Anterior',
+    next: 'Siguiente',
+  },
+  {
+    code: 'pt',
+    label: 'Português',
+    lang: 'pt-BR',
+    guide: 'Guia',
+    dev: 'Desenvolvimento',
+    gettingStarted: 'Primeiros passos',
+    advanced: 'Avançado',
+    devGuide: 'Guia de desenvolvimento',
+    introduction: 'Introdução',
+    quickStart: 'Início rápido',
+    driverSigning: 'Assinatura de drivers',
+    principles: 'Princípios',
+    deployTsa: 'Hospedar TSA',
+    disclaimer: 'Aviso legal',
+    build: 'Compilação',
+    tsaWorker: 'Desenvolvimento do TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'Nesta página',
+    prev: 'Anterior',
+    next: 'Próximo',
+  },
+  {
+    code: 'it',
+    label: 'Italiano',
+    lang: 'it-IT',
+    guide: 'Guida',
+    dev: 'Sviluppo',
+    gettingStarted: 'Guida introduttiva',
+    advanced: 'Avanzato',
+    devGuide: 'Guida allo sviluppo',
+    introduction: 'Introduzione',
+    quickStart: 'Avvio rapido',
+    driverSigning: 'Firma dei driver',
+    principles: 'Principi',
+    deployTsa: 'Self-hosting TSA',
+    disclaimer: 'Dichiarazione di non responsabilità',
+    build: 'Compilazione',
+    tsaWorker: 'Sviluppo TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'In questa pagina',
+    prev: 'Precedente',
+    next: 'Successivo',
+  },
+  {
+    code: 'ru',
+    label: 'Русский',
+    lang: 'ru-RU',
+    guide: 'Руководство',
+    dev: 'Разработка',
+    gettingStarted: 'Начало работы',
+    advanced: 'Продвинутое',
+    devGuide: 'Руководство разработчика',
+    introduction: 'Введение',
+    quickStart: 'Быстрый старт',
+    driverSigning: 'Подпись драйверов',
+    principles: 'Принцип работы',
+    deployTsa: 'Развёртывание TSA',
+    disclaimer: 'Отказ от ответственности',
+    build: 'Сборка',
+    tsaWorker: 'Разработка TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'Содержание',
+    prev: 'Назад',
+    next: 'Далее',
+  },
+  {
+    code: 'ar',
+    label: 'العربية',
+    lang: 'ar-SA',
+    guide: 'الدليل',
+    dev: 'التطوير',
+    gettingStarted: 'بدء الاستخدام',
+    advanced: 'متقدم',
+    devGuide: 'دليل التطوير',
+    introduction: 'مقدمة المشروع',
+    quickStart: 'البدء السريع',
+    driverSigning: 'توقيع التعريفات',
+    principles: 'المبادئ',
+    deployTsa: 'استضافة TSA',
+    disclaimer: 'إخلاء المسؤولية',
+    build: 'البناء',
+    tsaWorker: 'تطوير TSA Worker',
+    hookSigntool: 'HookSigntool',
+    outline: 'في هذه الصفحة',
+    prev: 'السابق',
+    next: 'التالي',
+  },
+]
+
+const locales = Object.fromEntries(
+  localeMessages.map((m) => [
+    m.code,
+    {
+      label: m.label,
+      lang: m.lang,
+      link: `/${m.code}/`,
+      themeConfig: {
+        nav: [
+          { text: m.guide, link: `/${m.code}/guide/introduction` },
+          { text: m.dev, link: `/${m.code}/dev/build` },
+          { text: 'GitHub', link: 'https://github.com/PIKACHUIM/FakeSign' },
+        ],
+        sidebar: {
+          [`/${m.code}/guide/`]: [
+            {
+              text: m.gettingStarted,
+              items: [
+                { text: m.introduction, link: `/${m.code}/guide/introduction` },
+                { text: m.quickStart, link: `/${m.code}/guide/quick-start` },
+                { text: m.driverSigning, link: `/${m.code}/guide/driver-signing` },
+              ],
+            },
+            {
+              text: m.advanced,
+              items: [
+                { text: m.principles, link: `/${m.code}/guide/principles` },
+                { text: m.deployTsa, link: `/${m.code}/guide/deploy-tsa` },
+                { text: m.disclaimer, link: `/${m.code}/guide/disclaimer` },
+              ],
+            },
+          ],
+          [`/${m.code}/dev/`]: [
+            {
+              text: m.devGuide,
+              items: [
+                { text: m.build, link: `/${m.code}/dev/build` },
+                { text: m.tsaWorker, link: `/${m.code}/dev/tsa-worker` },
+                { text: m.hookSigntool, link: `/${m.code}/dev/hook-signtool` },
+              ],
+            },
+          ],
+        },
+        outline: { label: m.outline },
+        docFooter: { prev: m.prev, next: m.next },
+      },
+    },
+  ]),
+)
+
 export default defineConfig({
   title: 'FakeSign',
   description: 'Self-built Timestamp Server for Driver Signing',
-  
+
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
   ],
 
-  locales: {
-    'zh': {
-      label: '简体中文',
-      lang: 'zh-CN',
-      link: '/zh/',
-      themeConfig: {
-        nav: [
-          { text: '指南', link: '/zh/guide/introduction' },
-          { text: '开发', link: '/zh/dev/build' },
-          { text: 'GitHub', link: 'https://github.com/PIKACHUIM/FakeSign' },
-        ],
-        sidebar: {
-          '/zh/guide/': [
-            {
-              text: '入门',
-              items: [
-                { text: '项目介绍', link: '/zh/guide/introduction' },
-                { text: '快速开始', link: '/zh/guide/quick-start' },
-                { text: '驱动签名', link: '/zh/guide/driver-signing' },
-              ]
-            },
-            {
-              text: '进阶',
-              items: [
-                { text: '技术原理', link: '/zh/guide/principles' },
-                { text: '自建服务', link: '/zh/guide/deploy-tsa' },
-                { text: '免责声明', link: '/zh/guide/disclaimer' },
-              ]
-            }
-          ],
-          '/zh/dev/': [
-            {
-              text: '开发指南',
-              items: [
-                { text: '编译构建', link: '/zh/dev/build' },
-                { text: 'TSA Worker 开发', link: '/zh/dev/tsa-worker' },
-                { text: 'HookSigntool', link: '/zh/dev/hook-signtool' },
-              ]
-            }
-          ]
-        },
-        outline: { label: '目录' },
-        docFooter: { prev: '上一页', next: '下一页' },
-      }
-    },
-    'en': {
-      label: 'English',
-      lang: 'en-US',
-      link: '/en/',
-      themeConfig: {
-        nav: [
-          { text: 'Guide', link: '/en/guide/introduction' },
-          { text: 'Dev', link: '/en/dev/build' },
-          { text: 'GitHub', link: 'https://github.com/PIKACHUIM/FakeSign' },
-        ],
-        sidebar: {
-          '/en/guide/': [
-            {
-              text: 'Getting Started',
-              items: [
-                { text: 'Introduction', link: '/en/guide/introduction' },
-                { text: 'Quick Start', link: '/en/guide/quick-start' },
-                { text: 'Driver Signing', link: '/en/guide/driver-signing' },
-              ]
-            },
-            {
-              text: 'Advanced',
-              items: [
-                { text: 'Principles', link: '/en/guide/principles' },
-                { text: 'Deploy TSA', link: '/en/guide/deploy-tsa' },
-                { text: 'Disclaimer', link: '/en/guide/disclaimer' },
-              ]
-            }
-          ],
-          '/en/dev/': [
-            {
-              text: 'Development',
-              items: [
-                { text: 'Build', link: '/en/dev/build' },
-                { text: 'TSA Worker', link: '/en/dev/tsa-worker' },
-                { text: 'HookSigntool', link: '/en/dev/hook-signtool' },
-              ]
-            }
-          ]
-        },
-      }
-    }
-  },
+  locales,
 
   themeConfig: {
     logo: '/logo.png',

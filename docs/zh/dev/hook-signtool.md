@@ -14,12 +14,12 @@ TimeStamp=2015-01-01T00:00:00
 ServerURL=http://timers.524228.xyz/
 ```
 
-### 方式二：修改源码
+### 方式二：使用命令行参数
 
-编辑 `SignTool/Hooktool/main.cpp`：
+启动签名工具时通过 `-ts` 指定时间戳：
 
-```cpp
-wcscat(buf, L"http://your-server/2015-01-01T00:00:00");
+```cmd
+DSignTool.exe -ts 2015-01-01T00:00:00
 ```
 
 ## 编译

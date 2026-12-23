@@ -17,7 +17,7 @@
 TSA_FAKE = "true"
 TSA_CERT = "-----BEGIN CERTIFICATE-----\n...\n-----END CERTIFICATE-----"
 TSA_KEYS = "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----"
-# TSA_KEYS_TYPE = "RSA"  # 可选: RSA, EC-P256, EC-P384, EC-P521, SM2
+# TSA_TYPE = "RSA"  # 可选: RSA, EC-P256, EC-P384, EC-P521, SM2
 ```
 
 ### 部署

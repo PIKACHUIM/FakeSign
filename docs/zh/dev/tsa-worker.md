@@ -25,7 +25,7 @@ TSWorker/src/
 |------|------|------|
 | `TSA_CERT` | ✅ | PEM 格式证书 |
 | `TSA_KEYS` | ✅ | PEM 格式私钥 |
-| `TSA_KEYS_TYPE` | ❌ | 密钥类型 (默认 RSA) |
+| `TSA_TYPE` | ❌ | 密钥类型 (默认 RSA) |
 | `TSA_FAKE` | ❌ | 允许伪造时间 (默认 false) |
 
 ## API 接口

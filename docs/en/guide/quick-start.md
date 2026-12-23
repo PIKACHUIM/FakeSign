@@ -3,7 +3,7 @@
 ## Prerequisites
 
 1. Windows (7/8/10/11)
-2. EV code signing certificate (this project **does not provide certificates**)
+2. Cross-signed EV code signing certificate (this project **does not provide certificates**)
 3. [Certificate Trust Installer](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
 
 ## Step 1: Install Trust Certificate
