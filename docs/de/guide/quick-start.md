@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # Nur Bestätigungsdialog ausblenden
 
 ## Schritt 2: Dateien signieren
 
-### Mit signtool
+### Mit dem TrustAsia-Signier-Tool (Standard)
+
+Laden Sie das [TrustAsia-Signier-Tool](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) herunter und konfigurieren Sie `hook.ini`:
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>Kommandozeilen-Signierung (signtool)</summary>
+
+Mit `signtool` signieren (RFC 3161, empfohlen):
 
 **RFC 3161 (SHA-256):**
 ```cmd
@@ -29,6 +42,8 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 ```cmd
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
+
+</details>
 
 ## Zeitstempel-URL-Format
 

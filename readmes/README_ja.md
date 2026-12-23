@@ -29,7 +29,17 @@
 
 1. [証明書インストールツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) を実行してルート証明書を信頼します。管理者権限で `/VERYSILENT` を付けるとサイレントインストールができます。
 2. クロス署名された EV コード署名証明書を用意します（本プロジェクトはいかなる証明書も提供しません）。
-3. `signtool` で署名します（RFC 3161 を推奨）：
+
+以下のいずれかの方法で署名します：
+
+### TrustAsia 署名ツールの使用（デフォルト）
+
+[TrustAsia 署名ツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) を解凍し、`hook.ini` の `TimeStamp` と `ServerURL` を編集してから、`DSignTool.exe` で「定義済みタイムスタンプ」を選択し、ドライバーモードで署名します。
+
+<details>
+<summary>コマンドライン署名（signtool）</summary>
+
+`signtool` で署名します（RFC 3161 を推奨）：
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-GUI でも利用できます。[TrustAsia 署名ツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) を解凍し、`hook.ini` の `TimeStamp` と `ServerURL` を編集してから、`DSignTool.exe` で「定義済みタイムスタンプ」を選択し、ドライバーモードで署名します。
+</details>
 
-4. ドライバーファイルは CAT を生成して署名する必要もあります。[ドライバー署名の手順](#ドライバー署名の手順)を参照してください。
+ドライバーファイルは CAT を生成して署名する必要もあります。[ドライバー署名の手順](#ドライバー署名の手順)を参照してください。
 
 > タイムスタンプアドレスと `hook.ini` 内の時刻はすべて UTC です。たとえば `2015-01-01T00:00:00` は北京時間の `2015-01-01 08:00:00` に相当します。
 

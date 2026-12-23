@@ -29,7 +29,17 @@
 
 1. Ejecute la [herramienta de instalación de certificados](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) para confiar en el certificado raíz; con permisos de administrador puede añadir `/VERYSILENT` para una instalación silenciosa.
 2. Prepare un certificado EV de firma de código con firma cruzada (este proyecto no proporciona ningún certificado).
-3. Firme con `signtool` (RFC 3161, recomendado):
+
+Elija uno de los métodos de firma siguientes:
+
+### Con la herramienta de firma TrustAsia (predeterminada)
+
+Descomprima la [herramienta de firma TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), modifique `TimeStamp` y `ServerURL` en `hook.ini`, seleccione «Marca de tiempo definida» en `DSignTool.exe` y firme en modo controlador.
+
+<details>
+<summary>Firma por línea de comandos (signtool)</summary>
+
+Firme con `signtool` (RFC 3161, recomendado):
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-También puede usar la interfaz gráfica: descomprima la [herramienta de firma TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), modifique `TimeStamp` y `ServerURL` en `hook.ini`, seleccione «Marca de tiempo definida» en `DSignTool.exe` y firme en modo controlador.
+</details>
 
-4. Los archivos de controlador también requieren generar y firmar un CAT; consulte [Flujo de firma de controladores](#flujo-de-firma-de-controladores).
+Los archivos de controlador también requieren generar y firmar un CAT; consulte [Flujo de firma de controladores](#flujo-de-firma-de-controladores).
 
 > Las direcciones de marca de tiempo y las horas de `hook.ini` están en UTC; por ejemplo, `2015-01-01T00:00:00` corresponde a `2015-01-01 08:00:00` hora de Pekín.
 

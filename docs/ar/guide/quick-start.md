@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # إخفاء مربع التأكيد فقط
 
 ## الخطوة الثانية: توقيع الملفات
 
-### استخدام signtool (مُوصى به)
+### استخدام أداة التوقيع TrustAsia (الافتراضي)
+
+نزّل [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) واضبط `hook.ini`:
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>التوقيع عبر سطر الأوامر (signtool)</summary>
+
+وقّع باستخدام `signtool` (RFC 3161، مُوصى به):
 
 **طابع زمني RFC 3161 (SHA-256):**
 ```cmd
@@ -30,15 +43,7 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
 
-### استخدام أداة التوقيع TrustAsia
-
-نزّل [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) واضبط `hook.ini`:
-
-```ini
-[TimeStamp]
-TimeStamp=2015-01-01T08:00:00
-ServerURL=http://timers.524228.xyz/
-```
+</details>
 
 ## صيغة عنوان URL للطابع الزمني
 

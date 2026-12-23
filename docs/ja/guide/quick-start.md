@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # 確認ダイアログのみ非表示
 
 ## ステップ 2：ファイルへの署名
 
-### signtool の使用
+### TrustAsia 署名ツールの使用（デフォルト）
+
+[TrustAsia 署名ツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) をダウンロードし、`hook.ini` を設定します：
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>コマンドライン署名（signtool）</summary>
+
+`signtool` で署名します（RFC 3161 を推奨）：
 
 **RFC 3161（SHA-256）：**
 ```cmd
@@ -29,6 +42,8 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 ```cmd
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
+
+</details>
 
 ## タイムスタンプ URL の形式
 

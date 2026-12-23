@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # Скрыть только подтвержд
 
 ## Шаг 2: Подпишите файлы
 
-### С помощью signtool
+### С помощью инструмента подписи TrustAsia (по умолчанию)
+
+Скачайте [инструмент подписи TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) и настройте `hook.ini`:
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>Подпись из командной строки (signtool)</summary>
+
+Подпишите с помощью `signtool` (RFC 3161, рекомендуется):
 
 **RFC 3161 (SHA-256):**
 ```cmd
@@ -29,6 +42,8 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 ```cmd
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
+
+</details>
 
 ## Формат URL штампа времени
 

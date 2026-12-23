@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # 확인 대화상자만 숨김
 
 ## 2단계: 파일 서명
 
-### signtool 사용
+### TrustAsia 서명 도구 사용(기본)
+
+[TrustAsia 서명 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)를 다운로드하고 `hook.ini`를 설정합니다:
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>명령줄 서명(signtool)</summary>
+
+`signtool`로 서명합니다(RFC 3161, 권장):
 
 **RFC 3161 (SHA-256):**
 ```cmd
@@ -29,6 +42,8 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 ```cmd
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
+
+</details>
 
 ## 타임스탬프 URL 형식
 

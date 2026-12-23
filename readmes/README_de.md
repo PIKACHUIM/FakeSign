@@ -29,7 +29,17 @@ Deutsch | [Español](README_es.md) | [Português](README_pt.md) | [Italiano](REA
 
 1. Führen Sie das [Zertifikat-Installationstool](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) aus, um den Root-Zertifikaten zu vertrauen. Mit Administratorrechten kann `/VERYSILENT` für eine stille Installation verwendet werden.
 2. Besorgen Sie ein cross-signiertes EV-Code-Signing-Zertifikat (dieses Projekt stellt keine Zertifikate bereit).
-3. Mit `signtool` signieren (RFC 3161, empfohlen):
+
+Wählen Sie eine der folgenden Signiermethoden:
+
+### Mit dem TrustAsia-Signier-Tool (Standard)
+
+Entpacken Sie das [TrustAsia-Signier-Tool](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), ändern Sie `TimeStamp` und `ServerURL` in `hook.ini`, wählen Sie in `DSignTool.exe` „Definierter Zeitstempel“ und signieren Sie im Treibermodus.
+
+<details>
+<summary>Kommandozeilen-Signierung (signtool)</summary>
+
+Mit `signtool` signieren (RFC 3161, empfohlen):
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-Alternativ kann die grafische Oberfläche verwendet werden: Entpacken Sie das [TrustAsia-Signier-Tool](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), ändern Sie `TimeStamp` und `ServerURL` in `hook.ini`, wählen Sie in `DSignTool.exe` „Definierter Zeitstempel“ und signieren Sie im Treibermodus.
+</details>
 
-4. Treiberdateien benötigen zusätzlich eine generierte und signierte CAT-Datei, siehe [Treiber-Signatur-Workflow](#treiber-signatur-workflow).
+Treiberdateien benötigen zusätzlich eine generierte und signierte CAT-Datei, siehe [Treiber-Signatur-Workflow](#treiber-signatur-workflow).
 
 > Die Zeitstempel-URLs und die Zeiten in `hook.ini` sind in UTC; zum Beispiel entspricht `2015-01-01T00:00:00` der Pekinger Zeit `2015-01-01 08:00:00`.
 

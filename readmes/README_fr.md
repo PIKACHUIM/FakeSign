@@ -29,7 +29,17 @@
 
 1. Exécutez l'[outil d'installation du certificat](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) pour approuver les certificats racine ; avec les droits administrateur, vous pouvez ajouter `/VERYSILENT` pour une installation silencieuse.
 2. Préparez un certificat de signature de code EV contresigné (cross-signed) (ce projet ne fournit aucun certificat).
-3. Signez avec `signtool` (RFC 3161, recommandé) :
+
+Choisissez l'une des méthodes de signature ci-dessous :
+
+### Avec l'outil de signature TrustAsia (par défaut)
+
+Décompressez l'[outil de signature TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), modifiez `TimeStamp` et `ServerURL` dans `hook.ini`, choisissez « Horodatage défini » dans `DSignTool.exe`, puis signez en mode pilote.
+
+<details>
+<summary>Signature en ligne de commande (signtool)</summary>
+
+Signez avec `signtool` (RFC 3161, recommandé) :
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-Vous pouvez aussi utiliser l'interface graphique : décompressez l'[outil de signature TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), modifiez `TimeStamp` et `ServerURL` dans `hook.ini`, choisissez « Horodatage défini » dans `DSignTool.exe`, puis signez en mode pilote.
+</details>
 
-4. Les fichiers de pilote nécessitent en outre la génération et la signature d'un fichier CAT ; voir [Processus de signature des pilotes](#processus-de-signature-des-pilotes).
+Les fichiers de pilote nécessitent en outre la génération et la signature d'un fichier CAT ; voir [Processus de signature des pilotes](#processus-de-signature-des-pilotes).
 
 > Les adresses d'horodatage et les heures dans `hook.ini` sont exprimées en UTC ; par exemple, `2015-01-01T00:00:00` correspond à `2015-01-01 08:00:00` heure de Beijing.
 

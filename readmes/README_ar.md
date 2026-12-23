@@ -29,7 +29,17 @@
 
 1. شغّل [أداة تثبيت الشهادة](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) للثقة في الشهادة الجذرية؛ ويمكن إضافة `/VERYSILENT` بصلاحيات المسؤول للتثبيت الصامت.
 2. جهّز شهادة توقيع كود EV موقّعة تبادليًا (هذا المشروع لا يوفّر أي شهادات).
-3. وقّع باستخدام `signtool` (RFC 3161، مُوصى به):
+
+اختر إحدى طريقتَي التوقيع أدناه:
+
+### استخدام أداة التوقيع TrustAsia (الافتراضي)
+
+فك ضغط [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)، وعدّل `TimeStamp` و`ServerURL` في `hook.ini`، ثم اختر «الطابع الزمني المحدّد» (Defined Timestamp) في `DSignTool.exe` ووقّع في وضع السائق.
+
+<details>
+<summary>التوقيع عبر سطر الأوامر (signtool)</summary>
+
+وقّع باستخدام `signtool` (RFC 3161، مُوصى به):
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-أو استخدم الواجهة الرسومية: فك ضغط [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)، وعدّل `TimeStamp` و`ServerURL` في `hook.ini`، ثم اختر «الطابع الزمني المحدّد» (Defined Timestamp) في `DSignTool.exe` ووقّع في وضع السائق.
+</details>
 
-4. تحتاج ملفات السائق أيضًا إلى إنشاء ملف CAT وتوقيعه، راجع [سير عمل توقيع السائق](#سير-عمل-توقيع-السائق).
+تحتاج ملفات السائق أيضًا إلى إنشاء ملف CAT وتوقيعه، راجع [سير عمل توقيع السائق](#سير-عمل-توقيع-السائق).
 
 > الطوابع الزمنية في العناوين وفي `hook.ini` بتوقيت UTC، فمثلًا `2015-01-01T00:00:00` يقابل `2015-01-01 08:00:00` بتوقيت بكين.
 

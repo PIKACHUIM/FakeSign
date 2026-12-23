@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # 仅隐藏确认对话框
 
 ## 步骤二：签名文件
 
-### 使用 signtool（推荐）
+### 使用亚洲诚信签名工具（默认）
+
+下载 [亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，配置 `hook.ini`：
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>命令行签名（signtool）</summary>
+
+使用 `signtool` 签名（RFC 3161，推荐）：
 
 **RFC 3161 时间戳（SHA-256）：**
 ```cmd
@@ -30,15 +43,7 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
 
-### 使用亚洲诚信签名工具
-
-下载 [亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，配置 `hook.ini`：
-
-```ini
-[TimeStamp]
-TimeStamp=2015-01-01T08:00:00
-ServerURL=http://timers.524228.xyz/
-```
+</details>
 
 ## 时间戳 URL 格式
 

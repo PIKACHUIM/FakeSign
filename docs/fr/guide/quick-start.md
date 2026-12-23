@@ -18,7 +18,20 @@ PikachuTestCert.exe /SILENT       # Masque uniquement la boîte de confirmation
 
 ## Étape 2 : signer des fichiers
 
-### Avec signtool (recommandé)
+### Avec l'outil de signature TrustAsia (par défaut)
+
+Téléchargez l'[outil de signature TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), puis configurez `hook.ini` :
+
+```ini
+[TimeStamp]
+TimeStamp=2015-01-01T08:00:00
+ServerURL=http://timers.524228.xyz/
+```
+
+<details>
+<summary>Signature en ligne de commande (signtool)</summary>
+
+Signez avec `signtool` (RFC 3161, recommandé) :
 
 **Horodatage RFC 3161 (SHA-256) :**
 ```cmd
@@ -30,15 +43,7 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
 
-### Avec l'outil de signature TrustAsia
-
-Téléchargez l'[outil de signature TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), puis configurez `hook.ini` :
-
-```ini
-[TimeStamp]
-TimeStamp=2015-01-01T08:00:00
-ServerURL=http://timers.524228.xyz/
-```
+</details>
 
 ## Format de l'URL d'horodatage
 

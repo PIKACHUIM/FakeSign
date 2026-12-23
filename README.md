@@ -29,7 +29,17 @@
 
 1. 运行[证书安装工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)信任根证书，管理员权限下可加 `/VERYSILENT` 静默安装。
 2. 准备带交叉签名的 EV 代码签名证书（本项目不提供任何证书）。
-3. 使用 `signtool` 签名（RFC 3161，推荐）：
+
+选择以下任一方式签名：
+
+### 使用亚洲诚信签名工具（默认）
+
+解压[亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，修改 `hook.ini` 中的 `TimeStamp` 与 `ServerURL`，在 `DSignTool.exe` 中选择「定义的时间戳」后以驱动模式签名。
+
+<details>
+<summary>命令行签名（signtool）</summary>
+
+使用 `signtool` 签名（RFC 3161，推荐）：
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-也可以使用图形界面：解压[亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，修改 `hook.ini` 中的 `TimeStamp` 与 `ServerURL`，在 `DSignTool.exe` 中选择「定义的时间戳」后以驱动模式签名。
+</details>
 
-4. 驱动文件还需生成并签名 CAT，见[驱动签名流程](#驱动签名流程)。
+驱动文件还需生成并签名 CAT，见[驱动签名流程](#驱动签名流程)。
 
 > 时间戳地址与 `hook.ini` 中的时间均为 UTC，例如 `2015-01-01T00:00:00` 对应北京时间 `2015-01-01 08:00:00`。
 

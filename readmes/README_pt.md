@@ -29,7 +29,17 @@
 
 1. Execute a [ferramenta de instalação de certificados](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) para confiar no certificado raiz; com privilégios de administrador, adicione `/VERYSILENT` para instalação silenciosa.
 2. Prepare um certificado EV de assinatura de código com assinatura cruzada (este projeto não fornece nenhum certificado).
-3. Assine com `signtool` (RFC 3161, recomendado):
+
+Escolha um dos métodos de assinatura abaixo:
+
+### Usando a ferramenta de assinatura TrustAsia (padrão)
+
+Extraia a [ferramenta de assinatura TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), edite `TimeStamp` e `ServerURL` em `hook.ini` e, no `DSignTool.exe`, selecione "Timestamp definido" e assine no modo driver.
+
+<details>
+<summary>Assinatura por linha de comando (signtool)</summary>
+
+Assine com `signtool` (RFC 3161, recomendado):
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-Também é possível usar a interface gráfica: extraia a [ferramenta de assinatura TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), edite `TimeStamp` e `ServerURL` em `hook.ini` e, no `DSignTool.exe`, selecione "Timestamp definido" e assine no modo driver.
+</details>
 
-4. Os arquivos de driver também precisam gerar e assinar um CAT; veja [Fluxo de assinatura de drivers](#fluxo-de-assinatura-de-drivers).
+Os arquivos de driver também precisam gerar e assinar um CAT; veja [Fluxo de assinatura de drivers](#fluxo-de-assinatura-de-drivers).
 
 > Os endereços de timestamp e o horário em `hook.ini` estão em UTC; por exemplo, `2015-01-01T00:00:00` corresponde a `2015-01-01 08:00:00` no horário de Pequim.
 

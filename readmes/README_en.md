@@ -29,7 +29,17 @@
 
 1. Run the [certificate installer](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) to trust the root certificates. Run as administrator with `/VERYSILENT` for a silent install.
 2. Prepare a cross-signed EV code signing certificate (this project does not provide certificates).
-3. Sign with `signtool` (RFC 3161, recommended):
+
+Choose either signing method below:
+
+### Using the TrustAsia signing tool (default)
+
+Extract the [TrustAsia signing tool](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), edit `TimeStamp` and `ServerURL` in `hook.ini`, choose "Defined Timestamp" in `DSignTool.exe`, and sign in driver mode.
+
+<details>
+<summary>Command-line signing (signtool)</summary>
+
+Sign with `signtool` (RFC 3161, recommended):
 
 ```cmd
 signtool sign /f cert.pfx /p password /fd sha256 ^
@@ -43,9 +53,9 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-Or use the GUI: extract the [TrustAsia signing tool](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), edit `TimeStamp` and `ServerURL` in `hook.ini`, choose "Defined Timestamp" in `DSignTool.exe`, and sign in driver mode.
+</details>
 
-4. Driver files also need a signed CAT file. See [Driver Signing Workflow](#driver-signing-workflow).
+Driver files also need a signed CAT file. See [Driver Signing Workflow](#driver-signing-workflow).
 
 > Timestamps in URLs and `hook.ini` are in UTC. For example, `2015-01-01T00:00:00` equals `2015-01-01 08:00:00` Beijing time.
 
