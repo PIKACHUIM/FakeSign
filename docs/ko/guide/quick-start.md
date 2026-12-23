@@ -4,11 +4,11 @@
 
 1. Windows (7/8/10/11)
 2. 교차 서명된 EV 코드 서명 인증서(이 프로젝트는 **인증서를 제공하지 않습니다**)
-3. [인증서 신뢰 설치 도구](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [인증서 신뢰 설치 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## 1단계: 신뢰 인증서 설치
 
-[인증서 신뢰 설치 도구](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)를 다운로드하여 실행합니다.
+[인증서 신뢰 설치 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)를 다운로드하여 실행합니다.
 
 자동 설치:
 ```cmd

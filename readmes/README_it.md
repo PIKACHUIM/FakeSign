@@ -27,7 +27,7 @@
 
 ## Avvio rapido
 
-1. Esegui lo [strumento di installazione dei certificati](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) per considerare attendibili i certificati radice; con privilegi di amministratore puoi aggiungere `/VERYSILENT` per un'installazione silenziosa.
+1. Esegui lo [strumento di installazione dei certificati](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) per considerare attendibili i certificati radice; con privilegi di amministratore puoi aggiungere `/VERYSILENT` per un'installazione silenziosa.
 2. Prepara un certificato di firma del codice EV con firma incrociata (questo progetto non fornisce alcun certificato).
 3. Firma con `signtool` (RFC 3161, consigliato):
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-In alternativa puoi usare l'interfaccia grafica: decomprimi lo [strumento di firma](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip), modifica `TimeStamp` e `ServerURL` in `hook.ini`, seleziona «Timestamp definito» in `DSignTool.exe` e firma in modalità driver.
+In alternativa puoi usare l'interfaccia grafica: decomprimi lo [strumento di firma TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), modifica `TimeStamp` e `ServerURL` in `hook.ini`, seleziona «Timestamp definito» in `DSignTool.exe` e firma in modalità driver.
 
 4. Anche i file dei driver richiedono la generazione e la firma di un file CAT; vedi [Procedura di firma dei driver](#procedura-di-firma-dei-driver).
 
@@ -107,7 +107,7 @@ Per i dettagli consulta la [documentazione sul self-hosting](../docs/it/guide/de
 - **SignTool**: dopo aver installato Detours, apri `SignTool/HookSigntool.sln` con Visual Studio e compila; per la configurazione vedi [SignTool/README.md](../SignTool/README.md)
 - **Sito di documentazione**: esegui `cd docs && npm install && npm run dev`
 
-Download precompilati: [strumento di installazione dei certificati](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [strumento di firma](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [servizio timestamp](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [pacchetto integrato tutto-in-uno](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+Download precompilati: [strumento di installazione dei certificati](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [strumento di firma TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [servizio timestamp](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [pacchetto integrato tutto-in-uno](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## Supporto
 

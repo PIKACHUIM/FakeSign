@@ -27,7 +27,7 @@
 
 ## 빠른 시작
 
-1. [인증서 설치 도구](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)를 실행하여 루트 인증서를 신뢰하도록 설정합니다. 관리자 권한으로 `/VERYSILENT`를 추가하면 자동(무음) 설치가 가능합니다.
+1. [인증서 설치 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)를 실행하여 루트 인증서를 신뢰하도록 설정합니다. 관리자 권한으로 `/VERYSILENT`를 추가하면 자동(무음) 설치가 가능합니다.
 2. 교차 서명된 EV 코드 서명 인증서를 준비합니다(이 프로젝트는 인증서를 제공하지 않습니다).
 3. `signtool`로 서명합니다(RFC 3161, 권장):
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-그래픽 인터페이스를 사용할 수도 있습니다: [서명 도구](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip)의 압축을 풀고 `hook.ini`의 `TimeStamp`와 `ServerURL`을 수정한 뒤, `DSignTool.exe`에서 「지정된 타임스탬프」를 선택하고 드라이버 모드로 서명합니다.
+그래픽 인터페이스를 사용할 수도 있습니다: [TrustAsia 서명 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)의 압축을 풀고 `hook.ini`의 `TimeStamp`와 `ServerURL`을 수정한 뒤, `DSignTool.exe`에서 「지정된 타임스탬프」를 선택하고 드라이버 모드로 서명합니다.
 
 4. 드라이버 파일은 CAT 파일도 생성하고 서명해야 합니다. [드라이버 서명 절차](#드라이버-서명-절차)를 참고하세요.
 
@@ -107,7 +107,7 @@ signtool sign /f cert.pfx /p password /fd sha256 ^
 - **SignTool**: Detours 설치 후 Visual Studio로 `SignTool/HookSigntool.sln`을 열어 컴파일, 설정은 [SignTool/README.md](../SignTool/README.md) 참고
 - **문서 사이트**: `cd docs && npm install && npm run dev` 실행
 
-미리 컴파일된 다운로드: [인증서 설치 도구](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [서명 도구](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [타임스탬프 서비스](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [올인원 통합 패키지](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+미리 컴파일된 다운로드: [인증서 설치 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [TrustAsia 서명 도구](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [타임스탬프 서비스](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [올인원 통합 패키지](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## 도움 및 지원
 

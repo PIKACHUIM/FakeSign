@@ -27,7 +27,7 @@
 
 ## Démarrage rapide
 
-1. Exécutez l'[outil d'installation du certificat](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) pour approuver les certificats racine ; avec les droits administrateur, vous pouvez ajouter `/VERYSILENT` pour une installation silencieuse.
+1. Exécutez l'[outil d'installation du certificat](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) pour approuver les certificats racine ; avec les droits administrateur, vous pouvez ajouter `/VERYSILENT` pour une installation silencieuse.
 2. Préparez un certificat de signature de code EV contresigné (cross-signed) (ce projet ne fournit aucun certificat).
 3. Signez avec `signtool` (RFC 3161, recommandé) :
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-Vous pouvez aussi utiliser l'interface graphique : décompressez l'[outil de signature](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip), modifiez `TimeStamp` et `ServerURL` dans `hook.ini`, choisissez « Horodatage défini » dans `DSignTool.exe`, puis signez en mode pilote.
+Vous pouvez aussi utiliser l'interface graphique : décompressez l'[outil de signature TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), modifiez `TimeStamp` et `ServerURL` dans `hook.ini`, choisissez « Horodatage défini » dans `DSignTool.exe`, puis signez en mode pilote.
 
 4. Les fichiers de pilote nécessitent en outre la génération et la signature d'un fichier CAT ; voir [Processus de signature des pilotes](#processus-de-signature-des-pilotes).
 
@@ -107,7 +107,7 @@ Pour plus de détails, voir la [documentation sur l'auto-hébergement](../docs/f
 - **SignTool** : après avoir installé Detours, ouvrez `SignTool/HookSigntool.sln` dans Visual Studio pour compiler ; la configuration est décrite dans [SignTool/README.md](../SignTool/README.md)
 - **Site de documentation** : exécutez `cd docs && npm install && npm run dev`
 
-Téléchargements précompilés : [outil d'installation du certificat](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [outil de signature](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [service d'horodatage](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [paquet tout-en-un](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+Téléchargements précompilés : [outil d'installation du certificat](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [outil de signature TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [service d'horodatage](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [paquet tout-en-un](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## Aide et support
 

@@ -4,11 +4,11 @@
 
 1. Windows (7/8/10/11)
 2. Certificado EV de firma de código con firma cruzada (este proyecto **no proporciona ningún certificado**)
-3. [Herramienta de instalación de certificados de confianza](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [Herramienta de instalación de certificados de confianza](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## Paso 1: Instalar el certificado de confianza
 
-Descargue y ejecute la [herramienta de instalación de certificados de confianza](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe).
+Descargue y ejecute la [herramienta de instalación de certificados de confianza](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe).
 
 Instalación silenciosa:
 ```cmd
@@ -32,7 +32,7 @@ signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00
 
 ### Con la herramienta de firma TrustAsia
 
-Descargue la [herramienta de firma TrustAsia](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) y configure `hook.ini`:
+Descargue la [herramienta de firma TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) y configure `hook.ini`:
 
 ```ini
 [TimeStamp]

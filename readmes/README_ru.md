@@ -27,7 +27,7 @@
 
 ## Быстрый старт
 
-1. Запустите [установщик сертификатов](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe), чтобы установить доверие к корневым сертификатам; при запуске от имени администратора можно добавить `/VERYSILENT` для тихой установки.
+1. Запустите [установщик сертификатов](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe), чтобы установить доверие к корневым сертификатам; при запуске от имени администратора можно добавить `/VERYSILENT` для тихой установки.
 2. Подготовьте EV-сертификат подписи кода с перекрёстной подписью (проект не предоставляет никаких сертификатов).
 3. Подпишите с помощью `signtool` (RFC 3161, рекомендуется):
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-Можно также воспользоваться графическим интерфейсом: распакуйте [инструмент подписи](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip), измените `TimeStamp` и `ServerURL` в `hook.ini`, в `DSignTool.exe` выберите «Заданный штамп времени» и подпишите в режиме драйвера.
+Можно также воспользоваться графическим интерфейсом: распакуйте [инструмент подписи TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip), измените `TimeStamp` и `ServerURL` в `hook.ini`, в `DSignTool.exe` выберите «Заданный штамп времени» и подпишите в режиме драйвера.
 
 4. Для файлов драйвера также нужно создать и подписать CAT, см. [Процесс подписи драйвера](#процесс-подписи-драйвера).
 
@@ -107,7 +107,7 @@ signtool sign /f cert.pfx /p password /fd sha256 ^
 - **SignTool**: установите Detours, откройте `SignTool/HookSigntool.sln` в Visual Studio и соберите; настройка описана в [SignTool/README.md](../SignTool/README.md)
 - **Документационный сайт**: выполните `cd docs && npm install && npm run dev`
 
-Готовые сборки: [установщик сертификатов](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [инструмент подписи](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [сервер штампов времени](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [комплексный пакет «два в одном»](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+Готовые сборки: [установщик сертификатов](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [инструмент подписи TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [сервер штампов времени](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [комплексный пакет «два в одном»](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## Помощь и поддержка
 

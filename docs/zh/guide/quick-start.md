@@ -4,11 +4,11 @@
 
 1. Windows 系统 (7/8/10/11)
 2. 带交叉签名的 EV 代码签名证书（本项目 **不提供任何证书**）
-3. [数字证书安装工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [数字证书安装工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## 步骤一：安装信任证书
 
-下载并运行 [数字证书安装工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)，按提示完成安装。
+下载并运行 [数字证书安装工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)，按提示完成安装。
 
 静默安装：
 ```cmd
@@ -32,7 +32,7 @@ signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00
 
 ### 使用亚洲诚信签名工具
 
-下载 [亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip)，配置 `hook.ini`：
+下载 [亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，配置 `hook.ini`：
 
 ```ini
 [TimeStamp]

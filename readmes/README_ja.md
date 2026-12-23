@@ -27,7 +27,7 @@
 
 ## クイックスタート
 
-1. [証明書インストールツール](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) を実行してルート証明書を信頼します。管理者権限で `/VERYSILENT` を付けるとサイレントインストールができます。
+1. [証明書インストールツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) を実行してルート証明書を信頼します。管理者権限で `/VERYSILENT` を付けるとサイレントインストールができます。
 2. クロス署名された EV コード署名証明書を用意します（本プロジェクトはいかなる証明書も提供しません）。
 3. `signtool` で署名します（RFC 3161 を推奨）：
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-GUI でも利用できます。[署名ツール](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) を解凍し、`hook.ini` の `TimeStamp` と `ServerURL` を編集してから、`DSignTool.exe` で「定義済みタイムスタンプ」を選択し、ドライバーモードで署名します。
+GUI でも利用できます。[TrustAsia 署名ツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) を解凍し、`hook.ini` の `TimeStamp` と `ServerURL` を編集してから、`DSignTool.exe` で「定義済みタイムスタンプ」を選択し、ドライバーモードで署名します。
 
 4. ドライバーファイルは CAT を生成して署名する必要もあります。[ドライバー署名の手順](#ドライバー署名の手順)を参照してください。
 
@@ -107,7 +107,7 @@ signtool sign /f cert.pfx /p password /fd sha256 ^
 - **SignTool**：Detours をインストールした後、Visual Studio で `SignTool/HookSigntool.sln` を開いてコンパイル。設定は [SignTool/README.md](../SignTool/README.md) を参照
 - **ドキュメントサイト**：`cd docs && npm install && npm run dev` を実行
 
-ビルド済みダウンロード：[証明書インストールツール](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [署名ツール](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [タイムスタンプサービス](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [2-in-1 統合パッケージ](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+ビルド済みダウンロード：[証明書インストールツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [TrustAsia 署名ツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [タイムスタンプサービス](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [2-in-1 統合パッケージ](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## ヘルプ・サポート
 

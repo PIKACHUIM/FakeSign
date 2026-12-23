@@ -4,11 +4,11 @@
 
 1. Windows (7/8/10/11)
 2. Cross-signiertes EV-Code-Signing-Zertifikat (dieses Projekt **stellt keine Zertifikate bereit**)
-3. [Installationsprogramm für vertrauenswürdige Zertifikate](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [Installationsprogramm für vertrauenswürdige Zertifikate](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## Schritt 1: Vertrauenswürdiges Zertifikat installieren
 
-Laden Sie das [Installationsprogramm für vertrauenswürdige Zertifikate](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) herunter und führen Sie es aus.
+Laden Sie das [Installationsprogramm für vertrauenswürdige Zertifikate](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) herunter und führen Sie es aus.
 
 Stille Installation:
 ```cmd

@@ -4,11 +4,11 @@
 
 1. Windows（7/8/10/11）
 2. クロス署名された EV コード署名証明書（本プロジェクトは**証明書を一切提供しません**）
-3. [証明書信頼インストールツール](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [証明書信頼インストールツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## ステップ 1：信頼証明書のインストール
 
-[証明書信頼インストールツール](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)をダウンロードして実行します。
+[証明書信頼インストールツール](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)をダウンロードして実行します。
 
 サイレントインストール：
 ```cmd

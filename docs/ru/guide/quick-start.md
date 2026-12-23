@@ -4,11 +4,11 @@
 
 1. Windows (7/8/10/11)
 2. EV-сертификат подписи кода с перекрёстной подписью (проект **не предоставляет сертификаты**)
-3. [Установщик доверенных сертификатов](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [Установщик доверенных сертификатов](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## Шаг 1: Установите доверенный сертификат
 
-Скачайте и запустите [установщик доверенных сертификатов](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe).
+Скачайте и запустите [установщик доверенных сертификатов](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe).
 
 Тихая установка:
 ```cmd

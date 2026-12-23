@@ -4,11 +4,11 @@
 
 1. نظام Windows (7/8/10/11)
 2. شهادة توقيع كود EV موقّعة تبادليًا (هذا المشروع **لا يوفّر أي شهادات**)
-3. [أداة تثبيت الشهادة الرقمية](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [أداة تثبيت الشهادة الرقمية](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## الخطوة الأولى: تثبيت شهادة الثقة
 
-نزّل [أداة تثبيت الشهادة الرقمية](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) وشغّلها، ثم أكمل التثبيت باتباع التعليمات.
+نزّل [أداة تثبيت الشهادة الرقمية](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) وشغّلها، ثم أكمل التثبيت باتباع التعليمات.
 
 التثبيت الصامت:
 ```cmd
@@ -30,9 +30,9 @@ signtool sign /f cert.pfx /p password /fd sha256 /tr "http://timers.524228.xyz/2
 signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00:00:00" file.sys
 ```
 
-### استخدام أداة التوقيع AsiaTrust (亚洲诚信)
+### استخدام أداة التوقيع TrustAsia
 
-نزّل [أداة التوقيع AsiaTrust](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) واضبط `hook.ini`:
+نزّل [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) واضبط `hook.ini`:
 
 ```ini
 [TimeStamp]

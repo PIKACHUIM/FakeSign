@@ -27,7 +27,7 @@
 
 ## 快速开始
 
-1. 运行[证书安装工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)信任根证书，管理员权限下可加 `/VERYSILENT` 静默安装。
+1. 运行[证书安装工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)信任根证书，管理员权限下可加 `/VERYSILENT` 静默安装。
 2. 准备带交叉签名的 EV 代码签名证书（本项目不提供任何证书）。
 3. 使用 `signtool` 签名（RFC 3161，推荐）：
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-也可以使用图形界面：解压[签名工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip)，修改 `hook.ini` 中的 `TimeStamp` 与 `ServerURL`，在 `DSignTool.exe` 中选择「定义的时间戳」后以驱动模式签名。
+也可以使用图形界面：解压[亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，修改 `hook.ini` 中的 `TimeStamp` 与 `ServerURL`，在 `DSignTool.exe` 中选择「定义的时间戳」后以驱动模式签名。
 
 4. 驱动文件还需生成并签名 CAT，见[驱动签名流程](#驱动签名流程)。
 
@@ -107,7 +107,7 @@ signtool sign /f cert.pfx /p password /fd sha256 ^
 - **SignTool**：安装 Detours 后使用 Visual Studio 打开 `SignTool/HookSigntool.sln` 编译，配置见 [SignTool/README.md](SignTool/README.md)
 - **文档站**：执行 `cd docs && npm install && npm run dev`
 
-预编译下载：[证书安装工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [签名工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [时间戳服务](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [二合一整合包](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+预编译下载：[证书安装工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [亚洲诚信签名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [时间戳服务](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [二合一整合包](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## 帮助支持
 

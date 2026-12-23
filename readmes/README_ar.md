@@ -27,7 +27,7 @@
 
 ## البدء السريع
 
-1. شغّل [أداة تثبيت الشهادة](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) للثقة في الشهادة الجذرية؛ ويمكن إضافة `/VERYSILENT` بصلاحيات المسؤول للتثبيت الصامت.
+1. شغّل [أداة تثبيت الشهادة](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) للثقة في الشهادة الجذرية؛ ويمكن إضافة `/VERYSILENT` بصلاحيات المسؤول للتثبيت الصامت.
 2. جهّز شهادة توقيع كود EV موقّعة تبادليًا (هذا المشروع لا يوفّر أي شهادات).
 3. وقّع باستخدام `signtool` (RFC 3161، مُوصى به):
 
@@ -43,7 +43,7 @@ signtool sign /f cert.pfx /p password ^
   /t "http://timers.524228.xyz/2015-01-01T00:00:00" /v driver.sys
 ```
 
-أو استخدم الواجهة الرسومية: فك ضغط [أداة التوقيع](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip)، وعدّل `TimeStamp` و`ServerURL` في `hook.ini`، ثم اختر «الطابع الزمني المحدّد» (Defined Timestamp) في `DSignTool.exe` ووقّع في وضع السائق.
+أو استخدم الواجهة الرسومية: فك ضغط [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)، وعدّل `TimeStamp` و`ServerURL` في `hook.ini`، ثم اختر «الطابع الزمني المحدّد» (Defined Timestamp) في `DSignTool.exe` ووقّع في وضع السائق.
 
 4. تحتاج ملفات السائق أيضًا إلى إنشاء ملف CAT وتوقيعه، راجع [سير عمل توقيع السائق](#سير-عمل-توقيع-السائق).
 
@@ -107,7 +107,7 @@ signtool sign /f cert.pfx /p password /fd sha256 ^
 - **SignTool**: بعد تثبيت Detours افتح `SignTool/HookSigntool.sln` في Visual Studio لتبني المشروع، راجع [SignTool/README.md](../SignTool/README.md) للإعدادات
 - **موقع الوثائق**: نفّذ `cd docs && npm install && npm run dev`
 
-التنزيلات المُجمّعة مسبقًا: [أداة تثبيت الشهادة](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe) · [أداة التوقيع](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip) · [خدمة الطابع الزمني](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampServer.zip) · [الحزمة الشاملة (2 في 1)](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampAllin1.zip)
+التنزيلات المُجمّعة مسبقًا: [أداة تثبيت الشهادة](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe) · [أداة التوقيع TrustAsia](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip) · [خدمة الطابع الزمني](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampServer.zip) · [الحزمة الشاملة (2 في 1)](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampAllin1.zip)
 
 ## المساعدة والدعم
 

@@ -4,11 +4,11 @@
 
 1. Windows 系統 (7/8/10/11)
 2. 帶交叉簽名的 EV 程式碼簽名憑證（本專案 **不提供任何憑證**）
-3. [數位憑證安裝工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)
+3. [數位憑證安裝工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)
 
 ## 步驟一：安裝信任憑證
 
-下載並執行 [數位憑證安裝工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/PikachuTestCert.exe)，依提示完成安裝。
+下載並執行 [數位憑證安裝工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/PikachuTestCert.exe)，依提示完成安裝。
 
 靜默安裝：
 ```cmd
@@ -32,7 +32,7 @@ signtool sign /f cert.pfx /p password /t "http://timers.524228.xyz/2015-01-01T00
 
 ### 使用亞洲誠信簽名工具
 
-下載 [亞洲誠信簽名工具](https://github.com/PIKACHUIM/FakeSign/raw/refs/heads/main/Releases/TimestampClient.zip)，設定 `hook.ini`：
+下載 [亞洲誠信簽名工具](https://github.com/PIKACHUIM/FakeSign/releases/download/1.0/TimestampClient.zip)，設定 `hook.ini`：
 
 ```ini
 [TimeStamp]
